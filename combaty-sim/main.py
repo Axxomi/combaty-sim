@@ -72,7 +72,7 @@ def main():
             attack(player, enemy, melee)
         elif cmd == "quit":
             print("Exiting...")
-            sys.exit()
+            return
         else:
             print("Unknown command!")
 
